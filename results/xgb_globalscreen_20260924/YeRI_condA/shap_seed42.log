@@ -1,0 +1,28 @@
+=== Cross-Validation (5-fold) ===
+{
+  "roc_auc_mean": 0.7011042585525351,
+  "roc_auc_std": 0.029409525542939984,
+  "pr_auc_mean": 0.7241912901812977,
+  "pr_auc_std": 0.03093735965412777,
+  "f1_mean": 0.6543311157209303,
+  "f1_std": 0.03661667861696417,
+  "acc_mean": 0.6492372051624389,
+  "acc_std": 0.025944560969752624,
+  "thr_mean": 0.48949876228968303
+}
+
+=== Train/Optimistic ===
+{
+  "n_rows": 3749,
+  "roc_auc_train": 0.9921846362259942,
+  "pr_auc_train": 0.9926361628283743,
+  "f1_at_cv_thr": 0.9489742240925829,
+  "acc_at_cv_thr": 0.948252867431315,
+  "cv_threshold_mean": 0.48949876228968303,
+  "final_model_calibrated": true,
+  "used_early_stopping": false,
+  "early_stopping_rounds": null
+}
+
+Saved outputs to: /scratch/share/work/sarah/xgb_globalscreen_20260924/YeRI_condA/shap_seed42
+Files: metrics_oof.json, metrics_train.json, cv_predictions.csv, roc_oof.png, pr_oof.png, roc_train.png, pr_train.png, feature_importance_perm.csv, feature_importance_perm.png, predictions.csv, predictions_bar_graph.png, model.joblib, summary.md, shap_beeswarm.png, shap_mean_abs.csv

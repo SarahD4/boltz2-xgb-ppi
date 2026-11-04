@@ -1,0 +1,3 @@
+[submodule "external/AF3-QuantumTunneling-XGB"]
+	path = external/AF3-QuantumTunneling-XGB
+	url = https://github.com/kouroshSA/AF3-QuantumTunneling-XGB.git

@@ -1,0 +1,20 @@
+# Structure / feature-extraction environment, as used: /share/work/sarah/envs/qt_env
+# Python 3.11.16 (conda). Frozen with pip freeze on 2026-11-04. Used for boltz_to_af3_summary.py and its MED4 RRS rebuild check
+# (the float32 PAE mean depends on the numpy build in its last digit; see README).
+contourpy==1.3.3
+# not imported by these scripts (environment shared with QT work): cuda-pathfinder==1.8.1
+# not imported by these scripts (environment shared with QT work): cupy-cuda13x==14.2.0
+cycler==0.12.1
+fonttools==4.64.0
+gemmi==0.7.5
+kiwisolver==1.5.1
+matplotlib==3.11.1
+numpy==2.2.6
+packaging==26.3
+pandas==3.0.5
+pillow==12.3.0
+pyparsing==3.3.2
+python-dateutil==2.9.0.post0
+# not imported by these scripts (environment shared with QT work): qutip==5.3.1
+scipy==1.17.1
+six==1.17.0
